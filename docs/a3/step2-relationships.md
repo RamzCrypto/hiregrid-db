@@ -78,10 +78,11 @@ Interviews are not read when a recruiter's own data is read, and a recruiter's d
 
 ## Collection Relationship Diagram
 
-![Collection Relationship Diagram](crd.png)
+![Collection Relationship Diagram](crd.svg)
 
-The seven entities of the ERD become four collections: `companies`, `vacancies`, `candidates` and `applications`. Three things appear only in the CRD:
+The seven entities of the ERD become four collections: `companies`, `vacancies`, `candidates` and `applications`. Four things appear only in the CRD:
 
 - **Embedded arrays.** Recruiters, work experience and interviews have no collection of their own. Each array has a fixed limit.
 - **Snapshots.** `vacancies.company`, `applications.vacancy` and `applications.candidate` hold copies of a few fields that lists and pages show. The copies in an application keep the values from the moment of submission.
 - **An extra reference.** `applications.companyId` repeats the company of the vacancy, so interviews and reports can be read per company without going through `vacancies` (operations 8 and 11). One company can have up to 30 x 500 = 15,000 applications.
+- **Computed counters.** `companies.applicationStats` holds the number of applications in each status. A nightly job calculates it for operation 11; the Computed pattern in [Step 4](step4-patterns.md) explains it.

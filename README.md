@@ -30,7 +30,7 @@ MongoDB data model for a job portal where companies publish vacancies, candidate
 | 4. Schema design patterns | [step4-patterns.md](docs/a3/step4-patterns.md) |
 | 5. Queries and evaluation | [step5-evaluation.md](docs/a3/step5-evaluation.md) |
 
-Diagrams: [conceptual ERD](docs/a3/erd.png) and [Collection Relationship Diagram](docs/a3/crd.png).
+Diagrams: [conceptual ERD](docs/a3/erd.png) and [Collection Relationship Diagram](docs/a3/crd.svg).
 
 ## Sample data
 

@@ -1,6 +1,6 @@
 # Step 3. Collections, Indexes and Sample Documents
 
-The collections, field names and types follow the CRD in [Step 2](step2-relationships.md). Operation numbers refer to the ranked list in [Step 1](step1-workload.md). One field group, `companies.applicationStats`, is not in the CRD: it is added by the Computed pattern in [Step 4](step4-patterns.md).
+The collections, field names and types follow the CRD in [Step 2](step2-relationships.md). Operation numbers refer to the ranked list in [Step 1](step1-workload.md). The field group `companies.applicationStats` comes from the Computed pattern in [Step 4](step4-patterns.md).
 
 "Req." shows whether a field is required. Inside an optional object, it means required when the object is present. The limits can be enforced with a `$jsonSchema` validator on each collection.
 
