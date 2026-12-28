@@ -1,0 +1,53 @@
+[
+  {
+    "_id": { "$oid": "6b1b88605e3b2f0012b50001" },
+    "companyId": { "$oid": "696dcb445e3b2f0012a40001" },
+    "company": {
+      "name": "Qadam Software",
+      "logoUrl": "https://cdn.hiregrid.example/logos/qadam-software.png"
+    },
+    "title": "Backend Developer (Node.js)",
+    "description": "Join the team that builds the order management platform for regional retailers. You will design REST APIs, model data in MongoDB, write integration tests and take part in code reviews. We expect at least two years of commercial experience with Node.js. The office is in the city centre, and two remote days per week are possible after the probation period.",
+    "skills": ["Node.js", "MongoDB", "REST API", "Docker"],
+    "location": "Almaty",
+    "employmentType": "full-time",
+    "salary": { "min": 600000, "max": 900000, "currency": "KZT" },
+    "status": "open",
+    "publishedAt": { "$date": "2026-12-11T05:30:00Z" },
+    "closesAt": { "$date": "2027-01-25T18:59:59Z" }
+  },
+  {
+    "_id": { "$oid": "6b1f6a725e3b2f0012b50002" },
+    "companyId": { "$oid": "6981c2b35e3b2f0012a40002" },
+    "company": {
+      "name": "Altyn Logistics Group",
+      "logoUrl": "https://cdn.hiregrid.example/logos/altyn-logistics.png"
+    },
+    "title": "Warehouse Shift Supervisor",
+    "description": "Lead a shift of 18 people in a 12,000 square metre distribution centre. You will plan daily staffing, control receiving and dispatch, keep stock records in the warehouse management system accurate and run safety briefings. Shifts are 2/2, transport from the city is provided.",
+    "skills": ["Team Management", "Inventory Control", "WMS", "Occupational Safety"],
+    "location": "Astana",
+    "employmentType": "full-time",
+    "salary": { "min": 380000, "max": 480000, "currency": "KZT" },
+    "status": "open",
+    "publishedAt": { "$date": "2026-12-14T04:15:00Z" },
+    "closesAt": { "$date": "2027-01-20T18:59:59Z" }
+  },
+  {
+    "_id": { "$oid": "6ae03ae75e3b2f0012b50003" },
+    "companyId": { "$oid": "6981c2b35e3b2f0012a40002" },
+    "company": {
+      "name": "Altyn Logistics Group",
+      "logoUrl": "https://cdn.hiregrid.example/logos/altyn-logistics.png"
+    },
+    "title": "Junior Data Analyst",
+    "description": "Prepare weekly delivery and warehouse reports, check data quality and maintain dashboards for the operations department. Good SQL is required, Python is an advantage. This is a six-month contract that can be extended.",
+    "skills": ["SQL", "Power BI", "Excel", "Python"],
+    "location": "Astana",
+    "employmentType": "contract",
+    "salary": { "min": 300000, "max": 400000, "currency": "KZT" },
+    "status": "closed",
+    "publishedAt": { "$date": "2026-10-27T06:00:00Z" },
+    "closesAt": { "$date": "2026-11-30T18:59:59Z" }
+  }
+]

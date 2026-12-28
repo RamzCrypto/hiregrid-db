@@ -1,0 +1,96 @@
+[
+  {
+    "_id": { "$oid": "6b1d05265e3b2f0012d70001" },
+    "vacancyId": { "$oid": "6b1b88605e3b2f0012b50001" },
+    "candidateId": { "$oid": "6a0f03dd5e3b2f0012c60001" },
+    "companyId": { "$oid": "696dcb445e3b2f0012a40001" },
+    "vacancy": {
+      "title": "Backend Developer (Node.js)",
+      "companyName": "Qadam Software"
+    },
+    "candidate": {
+      "fullName": "Aigerim Sadykova",
+      "headline": "Backend developer, 4 years with Node.js"
+    },
+    "coverLetter": "I have built payment services in Node.js for four years and recently moved a transaction history to MongoDB. Your order management platform is close to what I do now, and I would like to work on a product used by retailers in our region.",
+    "resumeUrl": "https://files.hiregrid.example/resumes/aigerim-sadykova-2026.pdf",
+    "status": "interview",
+    "appliedAt": { "$date": "2026-12-12T08:26:14Z" },
+    "interviews": [
+      {
+        "_id": { "$oid": "6b20e7e15e3b2f0012e80001" },
+        "recruiterId": { "$oid": "696dcb445e3b2f0012a40101" },
+        "recruiterName": "Aliya Nurpeisova",
+        "round": 1,
+        "format": "phone",
+        "scheduledAt": { "$date": "2026-12-18T06:00:00Z" },
+        "durationMin": 30,
+        "location": "+77015550142",
+        "result": "passed",
+        "feedback": "Clear communication, relevant experience, salary expectations are within the range."
+      },
+      {
+        "_id": { "$oid": "6b250e795e3b2f0012e80002" },
+        "recruiterId": { "$oid": "696dcb445e3b2f0012a40102" },
+        "recruiterName": "Timur Bekov",
+        "round": 2,
+        "format": "online",
+        "scheduledAt": { "$date": "2027-01-06T09:00:00Z" },
+        "durationMin": 60,
+        "location": "https://meet.hiregrid.example/qadam-backend-r2",
+        "result": "pending"
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "6b21d8105e3b2f0012d70002" },
+    "vacancyId": { "$oid": "6b1f6a725e3b2f0012b50002" },
+    "candidateId": { "$oid": "6a536d5e5e3b2f0012c60002" },
+    "companyId": { "$oid": "6981c2b35e3b2f0012a40002" },
+    "vacancy": {
+      "title": "Warehouse Shift Supervisor",
+      "companyName": "Altyn Logistics Group"
+    },
+    "candidate": {
+      "fullName": "Daniyar Omarov",
+      "headline": "Warehouse team lead with WMS experience"
+    },
+    "coverLetter": "I lead a team of nine in a retail warehouse and work with a WMS every day. I am ready to take responsibility for a larger shift and I am comfortable with a 2/2 schedule.",
+    "resumeUrl": "https://files.hiregrid.example/resumes/daniyar-omarov.pdf",
+    "status": "offer",
+    "appliedAt": { "$date": "2026-12-16T00:15:12Z" },
+    "interviews": [
+      {
+        "_id": { "$oid": "6b24e94b5e3b2f0012e80003" },
+        "recruiterId": { "$oid": "6981c2b35e3b2f0012a40202" },
+        "recruiterName": "Yerlan Dzhumabayev",
+        "round": 1,
+        "format": "onsite",
+        "scheduledAt": { "$date": "2026-12-22T05:00:00Z" },
+        "durationMin": 45,
+        "location": "Astana, Industrial Zone, Warehouse 4, office 12",
+        "result": "passed",
+        "feedback": "Knows warehouse processes well and gave good examples of solving staffing problems."
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "6aec72ee5e3b2f0012d70003" },
+    "vacancyId": { "$oid": "6ae03ae75e3b2f0012b50003" },
+    "candidateId": { "$oid": "6a0f03dd5e3b2f0012c60001" },
+    "companyId": { "$oid": "6981c2b35e3b2f0012a40002" },
+    "vacancy": {
+      "title": "Junior Data Analyst",
+      "companyName": "Altyn Logistics Group"
+    },
+    "candidate": {
+      "fullName": "Aigerim Sadykova",
+      "headline": "Backend developer, 4 years with Node.js"
+    },
+    "coverLetter": "I write SQL every day as a backend developer and would like to move closer to analytics. I can start with a contract and relocate to Astana.",
+    "resumeUrl": "https://files.hiregrid.example/resumes/aigerim-sadykova-2026.pdf",
+    "status": "rejected",
+    "appliedAt": { "$date": "2026-11-05T12:13:34Z" },
+    "interviews": []
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "_id": { "$oid": "696dcb445e3b2f0012a40001" },
+    "name": "Qadam Software",
+    "industry": "Information Technology",
+    "size": "51-200",
+    "location": "Almaty",
+    "website": "https://qadamsoftware.example",
+    "logoUrl": "https://cdn.hiregrid.example/logos/qadam-software.png",
+    "recruiters": [
+      {
+        "_id": { "$oid": "696dcb445e3b2f0012a40101" },
+        "fullName": "Aliya Nurpeisova",
+        "email": "aliya.nurpeisova@qadamsoftware.example",
+        "position": "Lead Technical Recruiter"
+      },
+      {
+        "_id": { "$oid": "696dcb445e3b2f0012a40102" },
+        "fullName": "Timur Bekov",
+        "email": "timur.bekov@qadamsoftware.example",
+        "position": "Head of Backend Development"
+      }
+    ],
+    "applicationStats": {
+      "total": 412,
+      "byStatus": {
+        "submitted": 96,
+        "in_review": 71,
+        "interview": 24,
+        "offer": 4,
+        "hired": 9,
+        "rejected": 187,
+        "withdrawn": 21
+      },
+      "computedAt": { "$date": "2026-12-27T21:00:00Z" }
+    }
+  },
+  {
+    "_id": { "$oid": "6981c2b35e3b2f0012a40002" },
+    "name": "Altyn Logistics Group",
+    "industry": "Transportation and Logistics",
+    "size": "201-500",
+    "location": "Astana",
+    "website": "https://altynlogistics.example",
+    "logoUrl": "https://cdn.hiregrid.example/logos/altyn-logistics.png",
+    "recruiters": [
+      {
+        "_id": { "$oid": "6981c2b35e3b2f0012a40201" },
+        "fullName": "Saule Akhmetova",
+        "email": "saule.akhmetova@altynlogistics.example",
+        "position": "HR Manager"
+      },
+      {
+        "_id": { "$oid": "6981c2b35e3b2f0012a40202" },
+        "fullName": "Yerlan Dzhumabayev",
+        "email": "yerlan.dzhumabayev@altynlogistics.example",
+        "position": "Warehouse Operations Director"
+      },
+      {
+        "_id": { "$oid": "6981c2b35e3b2f0012a40203" },
+        "fullName": "Olga Petrenko",
+        "email": "olga.petrenko@altynlogistics.example",
+        "position": "Recruitment Specialist"
+      }
+    ],
+    "applicationStats": {
+      "total": 538,
+      "byStatus": {
+        "submitted": 142,
+        "in_review": 88,
+        "interview": 31,
+        "offer": 7,
+        "hired": 16,
+        "rejected": 229,
+        "withdrawn": 25
+      },
+      "computedAt": { "$date": "2026-12-27T21:00:00Z" }
+    }
+  }
+]

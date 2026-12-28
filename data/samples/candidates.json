@@ -1,0 +1,68 @@
+[
+  {
+    "_id": { "$oid": "6a0f03dd5e3b2f0012c60001" },
+    "fullName": "Aigerim Sadykova",
+    "email": "aigerim.sadykova@mail.example",
+    "phone": "+77015550142",
+    "headline": "Backend developer, 4 years with Node.js",
+    "location": "Almaty",
+    "skills": ["Node.js", "MongoDB", "PostgreSQL", "Docker", "REST API"],
+    "experience": [
+      {
+        "companyName": "Tenge Pay Solutions",
+        "position": "Backend Developer",
+        "startDate": { "$date": "2024-03-01T00:00:00Z" },
+        "description": "Develops payment and refund services in Node.js, moved the transaction history to MongoDB."
+      },
+      {
+        "companyName": "Bilim Online",
+        "position": "Junior Backend Developer",
+        "startDate": { "$date": "2022-07-01T00:00:00Z" },
+        "endDate": { "$date": "2024-02-15T00:00:00Z" },
+        "description": "Built REST endpoints for course enrolment and wrote automated tests."
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "6a536d5e5e3b2f0012c60002" },
+    "fullName": "Daniyar Omarov",
+    "email": "daniyar.omarov@mail.example",
+    "phone": "+77025550187",
+    "headline": "Warehouse team lead with WMS experience",
+    "location": "Astana",
+    "skills": ["Team Management", "WMS", "Inventory Control", "Forklift Operation"],
+    "experience": [
+      {
+        "companyName": "Saryarka Retail",
+        "position": "Warehouse Team Lead",
+        "startDate": { "$date": "2023-05-10T00:00:00Z" },
+        "description": "Leads a team of 9 people, reduced picking errors by introducing barcode checks."
+      },
+      {
+        "companyName": "Nomad Cargo",
+        "position": "Storekeeper",
+        "startDate": { "$date": "2020-09-01T00:00:00Z" },
+        "endDate": { "$date": "2023-04-28T00:00:00Z" },
+        "description": "Received goods, prepared shipments and carried out monthly stock counts."
+      }
+    ]
+  },
+  {
+    "_id": { "$oid": "6afdc2535e3b2f0012c60003" },
+    "fullName": "Madina Kairatova",
+    "email": "madina.kairatova@mail.example",
+    "phone": "+77075550119",
+    "headline": "Junior Node.js developer",
+    "location": "Almaty",
+    "skills": ["JavaScript", "Node.js", "Express", "MongoDB", "Git"],
+    "experience": [
+      {
+        "companyName": "Zerde Web Studio",
+        "position": "Backend Intern",
+        "startDate": { "$date": "2026-02-02T00:00:00Z" },
+        "endDate": { "$date": "2026-08-31T00:00:00Z" },
+        "description": "Maintained an online store API and prepared database migration scripts."
+      }
+    ]
+  }
+]
